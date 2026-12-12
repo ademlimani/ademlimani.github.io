@@ -6,6 +6,9 @@ All courses at the Centre for Mathematical Sciences, Lund University.
 
 ## Courses
 
+**Linear Analysis** (7.5 credits) · [Spring 2027]{.teaching-term}<br>
+Lecturer.
+
 **Uncertainty Principles in Harmonic Analysis** (7.5 credits) · [Spring 2026]{.teaching-term}<br>
 Course designer and lecturer. [Lecture notes on arXiv](https://arxiv.org/abs/2604.24900).
 
@@ -16,7 +19,7 @@ Lecturer.
 Lecturer.
 
 **Linear Algebra 2** (7.5 credits) · [Autumn 2024]{.teaching-term}<br>
-Lecturer. Additional material on the principle of induction.
+Lecturer. Additional material: [On the principle of induction](files/induction.pdf) (PDF).
 
 ## Supervision
 
