@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Adem Limani"
+  site-url: "https://ademlimani.github.io"
+  description: "Adem Limani — mathematical analysis, Lund University"
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: notes.qmd
+        text: Notes
+    right:
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=6tu6ogMAAAAJ
+        aria-label: Google Scholar
+      - icon: rss
+        href: notes.xml
+        aria-label: RSS feed
+  page-footer:
+    left: "© Adem Limani"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    html-math-method: mathjax
+    toc: false
+    smooth-scroll: true
