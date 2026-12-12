@@ -22,4 +22,6 @@ Lecturer. Additional material on the principle of induction.
 
 ### Bachelor's theses
 
+**Isac Lindqvist**, *Smoothness conditions for lacunary series*, 2026.
+
 **Mathilda Lindell**, *[The Phragmén–Lindelöf Principle and its Applications](https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9206853&fileOId=9206856)*, Spring 2025.
