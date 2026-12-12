@@ -1,0 +1,25 @@
+---
+title: "Teaching"
+---
+
+All courses at the Centre for Mathematical Sciences, Lund University.
+
+## Courses
+
+**Uncertainty Principles in Harmonic Analysis** (7.5 credits) · [Spring 2026]{.teaching-term}<br>
+Course designer and lecturer. [Lecture notes on arXiv](https://arxiv.org/abs/2604.24900).
+
+**Number Theory** (7.5 credits) · [Autumn 2025]{.teaching-term}<br>
+Lecturer.
+
+**Mathematics for Natural Scientists** (15 credits) · [Spring 2025]{.teaching-term}<br>
+Lecturer.
+
+**Linear Algebra 2** (7.5 credits) · [Autumn 2024]{.teaching-term}<br>
+Lecturer. Additional material on the principle of induction.
+
+## Supervision
+
+### Bachelor's theses
+
+**Mathilda Lindell**, *[The Phragmén–Lindelöf Principle and its Applications](https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9206853&fileOId=9206856)*, Spring 2025.
