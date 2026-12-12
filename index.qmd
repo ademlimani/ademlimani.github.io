@@ -1,0 +1,32 @@
+---
+title: "Adem Limani"
+about:
+  template: trestles
+  # To add a photo: put it in the files/ folder and uncomment the next line
+  # image: files/photo.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:adem.limani@math.lu.se
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=6tu6ogMAAAAJ
+    - icon: file-earmark-pdf
+      text: arXiv
+      href: https://arxiv.org/search/?searchtype=author&query=Limani%2C+Adem
+---
+
+I am a postdoctoral researcher in mathematical analysis at **Lund University**, funded by the **Knut & Alice Wallenberg Foundation**.
+
+## Research
+
+My research lies in complex function theory, at the intersection of complex and harmonic analysis. Recently I have been studying boundary behaviour of holomorphic functions, typically through *threshold phenomena*: the interplay between localization, measured by notions of "smallness" of supports, and smoothness, quantified by Fourier decay and divided differences. Such questions usually rest on an underlying approximation or uniqueness problem.
+
+## Background
+
+I obtained my PhD from Lund University in May 2022, supervised by Prof. [Sandra Pott](https://www.lunduniversity.lu.se/lucat/user/1425602c6ff274e97f70b39bb3594d35). A research stipend from the Knut & Alice Wallenberg Foundation then took me to the Universitat Autònoma de Barcelona as a postdoc, mentored by Prof. [Artur Nicolau](https://mat.uab.cat/~artur/).
+
+## Contact
+
+[adem.limani@math.lu.se](mailto:adem.limani@math.lu.se)<br>
+Room 406, Centre for Mathematical Sciences, Lund University
