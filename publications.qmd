@@ -33,7 +33,7 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=6
    *Israel Journal of Mathematics*, accepted. [[arXiv](https://arxiv.org/abs/2508.02361)]{.pub-links}
 
 3. [Revisiting cyclic elements in growth spaces]{.pub-title} (with L. Bergqvist and B. Malman).<br>
-   *Annales Fennici Mathematici* **50** (2025), no. 2. [[Journal](https://afm.journal.fi/article/view/177932/119832) [arXiv](https://arxiv.org/abs/2503.23987)]{.pub-links}
+   *Annales Fennici Mathematici*, 2025. [[Journal](https://afm.journal.fi/article/view/177932/119832) [arXiv](https://arxiv.org/abs/2503.23987)]{.pub-links}
 
 4. [A generic threshold phenomena in weighted $\ell^2$]{.pub-title}.<br>
    *Comptes Rendus Mathématique*. [[Journal](https://doi.org/10.5802/crmath.775) [arXiv](https://arxiv.org/abs/2505.15937)]{.pub-links}
@@ -45,25 +45,25 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=6
    *Journal d'Analyse Mathématique*, accepted. [[Journal](https://doi.org/10.1007/s11854-025-0414-z)]{.pub-links}
 
 7. [Shift invariant subspaces in growth spaces and sets of finite entropy]{.pub-title}.<br>
-   *Journal of the London Mathematical Society* **109** (2024), no. 5. [[arXiv](https://arxiv.org/abs/2304.09081)]{.pub-links}
+   *Journal of the London Mathematical Society*, 2024. [[arXiv](https://arxiv.org/abs/2304.09081)]{.pub-links}
 
 8. [Constructions of some families of smooth Cauchy transforms]{.pub-title} (with B. Malman).<br>
-   *Canadian Journal of Mathematics* (2023), 1–26. [[Journal](https://doi.org/10.4153/S0008412X23000081) [arXiv](https://arxiv.org/abs/2111.14112)]{.pub-links}
+   *Canadian Journal of Mathematics*, 2023. [[Journal](https://doi.org/10.4153/S0008412X23000081) [arXiv](https://arxiv.org/abs/2111.14112)]{.pub-links}
 
 9. [On the problem of smooth approximations in $\mathcal{H}(b)$ and connections to subnormal operators]{.pub-title} (with B. Malman).<br>
-   *Journal of Functional Analysis* **284** (2023), no. 5, 109803. [[Journal](https://www.sciencedirect.com/science/article/pii/S0022123622004232) [arXiv](https://arxiv.org/abs/2108.08629)]{.pub-links}
+   *Journal of Functional Analysis*, 2023. [[Journal](https://www.sciencedirect.com/science/article/pii/S0022123622004232) [arXiv](https://arxiv.org/abs/2108.08629)]{.pub-links}
 
 10. [An abstract approach to approximation in spaces of pseudocontinuable functions]{.pub-title} (with B. Malman).<br>
-    *Proc. Amer. Math. Soc.* **150** (2022), 2509–2519. [[Journal](https://www.ams.org/journals/proc/2022-150-06/S0002-9939-2022-15864-X/home.html) [arXiv](https://arxiv.org/abs/2106.09828)]{.pub-links}
+    *Proceedings of the American Mathematical Society*, 2022. [[Journal](https://www.ams.org/journals/proc/2022-150-06/S0002-9939-2022-15864-X/home.html) [arXiv](https://arxiv.org/abs/2106.09828)]{.pub-links}
 
 11. [On model spaces and density of functions smooth on the boundary]{.pub-title} (with B. Malman).<br>
-    *Revista Matemática Iberoamericana* (2022). [[Journal](https://ems.press/journals/rmi/articles/6866100) [arXiv](https://arxiv.org/abs/2101.01746)]{.pub-links}
+    *Revista Matemática Iberoamericana*, 2022. [[Journal](https://ems.press/journals/rmi/articles/6866100) [arXiv](https://arxiv.org/abs/2101.01746)]{.pub-links}
 
 12. [Bloch functions and Bekollé–Bonami weights]{.pub-title} (with A. Nicolau).<br>
-    *Indiana Univ. Math. J.* **72** (2023), no. 2, 381–207. [[arXiv](https://arxiv.org/abs/2009.10445)]{.pub-links}
+    *Indiana University Mathematics Journal*, 2023. [[arXiv](https://arxiv.org/abs/2009.10445)]{.pub-links}
 
 13. [Generalized Cesàro operators: geometry of spectra and quasi-nilpotency]{.pub-title} (with B. Malman).<br>
-    *International Mathematics Research Notices* **2021** (2021), no. 23, 17695–17707. [[Journal](https://academic.oup.com/imrn/article/2021/23/17695/5826151) [arXiv](https://arxiv.org/abs/1905.03609)]{.pub-links}
+    *International Mathematics Research Notices*, 2021. [[Journal](https://academic.oup.com/imrn/article/2021/23/17695/5826151) [arXiv](https://arxiv.org/abs/1905.03609)]{.pub-links}
 :::
 
 ## Lecture notes and surveys
