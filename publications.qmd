@@ -27,22 +27,22 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=6
 
 ::: {.pubs}
 1. [Summable analogous to the Ivashev-Musatov Theorems]{.pub-title}.<br>
-   *Studia Mathematica*, accepted. [[arXiv](https://arxiv.org/abs/2505.08980)]{.pub-links}
+   *Studia Mathematica*, accepted, 2025. [[arXiv](https://arxiv.org/abs/2505.08980)]{.pub-links}
 
 2. [Generic behavior of measures with slowly decaying Fourier coefficients]{.pub-title}.<br>
-   *Israel Journal of Mathematics*, accepted. [[arXiv](https://arxiv.org/abs/2508.02361)]{.pub-links}
+   *Israel Journal of Mathematics*, accepted, 2026. [[arXiv](https://arxiv.org/abs/2508.02361)]{.pub-links}
 
 3. [Revisiting cyclic elements in growth spaces]{.pub-title} (with L. Bergqvist and B. Malman).<br>
    *Annales Fennici Mathematici*, 2025. [[Journal](https://afm.journal.fi/article/view/177932/119832) [arXiv](https://arxiv.org/abs/2503.23987)]{.pub-links}
 
-4. [A generic threshold phenomena in weighted $\ell^2$]{.pub-title}.<br>
-   *Comptes Rendus Mathématique*. [[Journal](https://doi.org/10.5802/crmath.775) [arXiv](https://arxiv.org/abs/2505.15937)]{.pub-links}
+4. [A generic threshold phenomenon in weighted $\ell^2$]{.pub-title}.<br>
+   *Comptes Rendus Mathématique*, 2026. [[Journal](https://doi.org/10.5802/crmath.775) [arXiv](https://arxiv.org/abs/2505.15937)]{.pub-links}
 
 5. [Shift invariant subspaces in the Bloch space]{.pub-title} (with A. Nicolau).<br>
-   *American Journal of Mathematics*, accepted. [[arXiv](https://arxiv.org/abs/2306.14360)]{.pub-links}
+   *American Journal of Mathematics*, accepted, 2025. [[arXiv](https://arxiv.org/abs/2306.14360)]{.pub-links}
 
 6. [Fourier coefficients of normalized Cauchy transforms]{.pub-title}.<br>
-   *Journal d'Analyse Mathématique*, accepted. [[Journal](https://doi.org/10.1007/s11854-025-0414-z)]{.pub-links}
+   *Journal d'Analyse Mathématique*, 2025. [[Journal](https://doi.org/10.1007/s11854-025-0414-z)]{.pub-links}
 
 7. [Shift invariant subspaces in growth spaces and sets of finite entropy]{.pub-title}.<br>
    *Journal of the London Mathematical Society*, 2024. [[arXiv](https://arxiv.org/abs/2304.09081)]{.pub-links}
