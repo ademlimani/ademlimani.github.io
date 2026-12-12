@@ -1,0 +1,13 @@
+---
+title: "Notes"
+subtitle: "Short observations and remarks — things too small for a paper."
+listing:
+  contents: notes
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+  date-format: "D MMMM YYYY"
+page-layout: full
+title-block-banner: false
+---
