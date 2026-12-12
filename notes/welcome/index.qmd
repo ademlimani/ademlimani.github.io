@@ -1,0 +1,33 @@
+---
+title: "Welcome — and a template for future notes"
+date: 2026-10-22
+categories: [meta]
+description: "What this section is for, and an example of how a note with mathematics looks."
+draft: true
+---
+
+This page is a **template**. It is marked `draft: true`, so it does not appear on the live site. Copy this folder to start a new note, then delete it when you no longer need it.
+
+## What these notes are for
+
+Short observations, remarks, counterexamples and simplified proofs that are worth recording but too small for a paper.
+
+## Mathematics
+
+Inline maths works as in LaTeX: a function $f$ in the Bloch space $\mathcal{B}$ satisfies
+$\sup_{z \in \mathbb{D}} (1-|z|^2)\,|f'(z)| < \infty$.
+
+Displayed equations too:
+
+$$
+\widehat{\mu}(n) = \int_{\mathbb{T}} \overline{\zeta}^{\,n} \, d\mu(\zeta), \qquad n \in \mathbb{Z}.
+$$
+
+::: {#thm-example}
+## A theorem environment
+Theorems, lemmas and proofs are numbered automatically and can be cross-referenced, e.g. @thm-example.
+:::
+
+::: {.proof}
+Proofs end with a QED symbol.
+:::
