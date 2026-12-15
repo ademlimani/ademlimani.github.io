@@ -7,19 +7,22 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=6
 ## Preprints
 
 ::: {.pubs}
-1. [Invertible non-cyclic functions in the little Bloch space]{.pub-title}.<br>
+1. [Three remarks on cyclicity in the Dirichlet space]{.pub-title}.<br>
+   arXiv preprint, 13 December 2026. [[arXiv](https://arxiv.org/abs/2612.20877)]{.pub-links}
+
+2. [Invertible non-cyclic functions in the little Bloch space]{.pub-title}.<br>
    arXiv preprint, 19 October 2026. [[arXiv](https://arxiv.org/abs/2610.26318)]{.pub-links}
 
-2. [Uniqueness sets in weighted $\ell^2$-spaces via simultaneous approximation]{.pub-title} (with L. Bergqvist and B. Malman).<br>
+3. [Uniqueness sets in weighted $\ell^2$-spaces via simultaneous approximation]{.pub-title} (with L. Bergqvist and B. Malman).<br>
    arXiv preprint, 21 September 2026. [[arXiv](https://arxiv.org/abs/2609.24307)]{.pub-links}
 
-3. [Asymmetric uniqueness sets in $\ell^q$]{.pub-title} (with T. Persson).<br>
+4. [Asymmetric uniqueness sets in $\ell^q$]{.pub-title} (with T. Persson).<br>
    arXiv preprint, 9 March 2026. [[arXiv](https://arxiv.org/abs/2603.08482)]{.pub-links}
 
-4. [Asymptotic polynomial approximation in the Bloch space]{.pub-title}.<br>
+5. [Asymptotic polynomial approximation in the Bloch space]{.pub-title}.<br>
    arXiv preprint, 13 March 2024. [[arXiv](https://arxiv.org/abs/2403.08723)]{.pub-links}
 
-5. [Sparse Lerner operators in infinite dimensions]{.pub-title} (with S. Pott).<br>
+6. [Sparse Lerner operators in infinite dimensions]{.pub-title} (with S. Pott).<br>
    arXiv preprint, 31 March 2021. [[arXiv](https://arxiv.org/abs/2103.17005)]{.pub-links}
 :::
 
