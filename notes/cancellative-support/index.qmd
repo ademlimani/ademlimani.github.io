@@ -10,13 +10,15 @@ bibliography: references.bib
 
 Adem Limani[^vr], Centre for Mathematical Sciences, Lund University
 
+*This note is not intended for publication.*
+
 [^vr]: Adem Limani is supported by the Swedish Research Council (Vetenskapsrådet), Starting Grant no. 2025-05093.
 
 It is a classical fact in distribution theory that any distribution $S$ on an open set $\mathcal{U} \subseteq \mathbb{R}^d$ of finite order $m$ can be identified with a tuple of locally finite Borel measures $(\mu_\alpha)_{|\alpha|\leq m}$ on $\mathcal{U}$, via
 $$
 S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha ,
 $$
-which naturally enables the extension of $S$ to a continuous linear functional on the space $C^m_c(\mathcal{U})$ of $m$ times continuously differentiable functions with compact support in $\mathcal{U}$. A tempting thought is that if we start with a compactly supported distribution $S$, say $\textbf{Supp}(S)\subseteq E$ for some compact subset $E\subset \mathcal{U}$, then the associated measures $\mu_\alpha$ can also be taken to be supported in $E$. However, it turns out that the aforementioned identification dramatically fails to preserve such supporting properties, and the purpose of this note is to demonstrate this failure by means of an instructive counter-example.
+which naturally enables the extension of $S$ to a continuous linear functional on the space $C^m_0(\mathcal{U})$ of $m$ times continuously differentiable functions with compact support in $\mathcal{U}$. A tempting thought is that if we start with a compactly supported distribution $S$, say $\operatorname{supp}(S)\subseteq E$ for some compact subset $E\subset \mathcal{U}$, then the associated measures $\mu_\alpha$ can also be taken to be supported in $E$. However, it turns out that the aforementioned identification dramatically fails to preserve such supporting properties, and the purpose of this note is to demonstrate this failure by means of an instructive counter-example.
 
 ::: {.observation}
 **Proposition.** There exists a compact set $E \subset \mathbb{R}^d$ and a distribution $S$ of order one supported in $E$, such that for no integer $m\geq 0$ can $S$ be written as
@@ -26,13 +28,13 @@ $$
 with finite Borel measures $\mu_\alpha$ supported in $E$.
 :::
 
-*The distribution.* Let $e_1$ denote the first unit vector in $\mathbb{R}^d$. The set
+**The distribution.** Let $e_1$ denote the first unit vector in $\mathbb{R}^d$. The set
 $$
 E = \{0\}\cup\{2^{-n}e_1 : n=1,2,3,\dots\}
 $$
 is compact, and we define
 $$
-S(\varphi) = \sum_{n\geq 1} \big( \varphi(2^{-n}e_1)-\varphi(0)\big), \qquad \varphi \in C^\infty_c(\mathbb{R}^d).
+S(\varphi) = \sum_{n\geq 1} \big( \varphi(2^{-n}e_1)-\varphi(0)\big), \qquad \varphi \in C^\infty_0(\mathbb{R}^d).
 $$
 By the mean value theorem, we have
 $$
@@ -40,25 +42,30 @@ $$
 $$
 Hence $S$ is a distribution of order at most one, and it is clearly supported in $E$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S$ well-defined.
 
-::: {.proof}
-Suppose that $S$ can be written as above, with all $\mu_\alpha$ supported in $E$. Fix a positive integer $N$. Since each $2^{-n}e_1$ is an isolated point of $E$, there exists $\varphi_N \in C^\infty_c(\mathbb{R}^d)$, supported in the ball $\{|x|<2\}$ and with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$, which includes the origin. Then $S(\varphi_N)=N$. In particular, $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ survives, and we get
+**Proof.** Suppose that $S$ can be written as above, with all $\mu_\alpha$ supported in $E$. Fix a positive integer $N$. Since each $2^{-n}e_1$ is an isolated point of $E$, there exists $\varphi_N \in C^\infty_0(\mathbb{R}^d)$, supported in the ball $\{|x|<2\}$ and with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$, which includes the origin. Then $S(\varphi_N)=N$. In particular, $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ survives, and we get
 $$
 N = S(\varphi_N) = \int_E \varphi_N \, d\mu_0 \leq |\mu_0|(E) .
 $$
 This holds for all $N$, which contradicts that $\mu_0$ is a finite measure.
-:::
 
 A similar construction appears in Hörmander's book [@hormander, Example 2.3.2], for any compact set which is not the union of finitely many compact connected sets.
 
-*Where the measure lives.* By the fundamental theorem of calculus, we have
+**Where the measure lives.** By the fundamental theorem of calculus, we have
 $$
 S(\varphi) = \sum_{n\geq 1} \int_0^{2^{-n}} \partial_1 \varphi(te_1) \, dt .
 $$
 Hence $S = -\partial_1 \mu$, where $\mu$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$, which has total mass $1$. So $S$ is the derivative of a single finite measure, but that measure is supported on the whole segment $[0,\tfrac{1}{2}e_1]$, and not in $E$ itself.
 
-*A consolation prize.* Let $S$ be a compactly supported distribution on $\mathcal{U}$ of order $m$. Then the measures $\mu_\alpha$ can be taken to be finite and supported in any compact neighborhood $K\subset \mathcal{U}$ of $\textbf{Supp}(S)$. Indeed, pick $\chi \in C^\infty_c(\mathcal{U})$ supported in $K$, with $\chi = 1$ in a neighborhood of $\textbf{Supp}(S)$. Since $S$ is of order $m$, the Leibniz rule gives
+::: {.observation}
+**Proposition (Consolation prize).** Let $S$ be a compactly supported distribution on $\mathcal{U}$ of order $m$, and let $K\subset \mathcal{U}$ be any compact neighborhood of $\operatorname{supp}(S)$. Then there exist finite Borel measures $(\mu_\alpha)_{|\alpha|\leq m}$ supported in $K$, such that
 $$
-|S(\varphi)| = |S(\chi \varphi)| \leq C \sum_{|\alpha|\leq m} \sup_K |\partial^\alpha \varphi|, \qquad \varphi \in C^\infty_c(\mathcal{U}).
+S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha .
+$$
+:::
+
+**Proof.** Pick $\chi \in C^\infty_0(\mathcal{U})$ supported in $K$, with $\chi = 1$ in a neighborhood of $\operatorname{supp}(S)$. Since $S$ is of order $m$, the Leibniz rule gives
+$$
+|S(\varphi)| = |S(\chi \varphi)| \leq C \sum_{|\alpha|\leq m} \sup_K |\partial^\alpha \varphi|, \qquad \varphi \in C^\infty_0(\mathcal{U}).
 $$
 Hence $(\partial^\alpha \varphi|_K)_{|\alpha|\leq m} \mapsto S(\varphi)$ is a well-defined bounded linear functional on a subspace of $\bigoplus_{|\alpha|\leq m} C(K)$. By the Hahn-Banach theorem it extends to the whole space, and by the Riesz representation theorem there exist finite Borel measures $\nu_\alpha$ on $K$ with
 $$
