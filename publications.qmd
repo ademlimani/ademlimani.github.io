@@ -20,7 +20,7 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=6
    arXiv preprint, 31 March 2021. [[arXiv](https://arxiv.org/abs/2103.17005)]{.pub-links}
 :::
 
-## Human–AI collaborative preprints
+## AI-assisted research
 
 ::: {.pubs}
 1. [The Bergman projection via averages of dyadic sparse operators]{.pub-title} (with S. Pott).<br>
