@@ -25,11 +25,11 @@ I'm Adem Limani, a postdoctoral researcher in mathematical analysis, currently a
 
 ## Background
 
-I obtained my PhD degree from Lund University in May 2022, under the supervision of Prof. [Sandra Pott](https://www.lunduniversity.lu.se/lucat/user/1425602c6ff274e97f70b39bb3594d35). After completing my doctoral studies, I received a research stipend from the **Knut & Alice Wallenberg Foundation**, which enabled me to carry out postdoctoral research at Universitat Autònoma de Barcelona, under the mentorship of Prof. [Artur Nicolau](https://mat.uab.cat/~artur/). I was funded by the **Knut & Alice Wallenberg Foundation** from 2022 to November 2026.
+I obtained my PhD degree from Lund University in May 2022, under the supervision of Prof. [Sandra Pott](https://www.lunduniversity.lu.se/lucat/user/1425602c6ff274e97f70b39bb3594d35). After completing my doctoral studies, I received a research stipend from the **Knut & Alice Wallenberg Foundation**, which enabled me to carry out postdoctoral research at Universitat Autònoma de Barcelona, under the mentorship of Prof. [Artur Nicolau](https://mat.uab.cat/~artur/). I was funded by the **Knut & Alice Wallenberg Foundation** from 2022 to 2026.
 
 ## Research
 
-My research primarily focuses on complex function theory, confined within the intersection of complex analysis and harmonic analysis. Recently, my research has revolved around studying various aspects of boundary behaviors of holomorphic functions, typically from the perspective of *threshold phenomena* concerning the interplay between localization (measured by various notions of "smallness" of supports) and smoothness (quantified by Fourier decay and/or divided differences). This interplay is a form of the *uncertainty principle* in harmonic analysis. These kinds of questions are typically based on some underlying approximation and uniqueness problem.
+My research primarily focuses on complex function theory, confined within the intersection between complex analysis and harmonic analysis, much of which may be regarded as a form of *uncertainty principles*. Recently, my research has revolved around studying various aspects of boundary behaviors of holomorphic functions, typically from the perspective of *threshold phenomena* concerning the interplay between localization (measured by various notions of "smallness" of supports) and smoothness (quantified by Fourier decay and/or divided differences). These kinds of questions are typically based on some underlying approximation and uniqueness problem.
 
 ## Contact
 
