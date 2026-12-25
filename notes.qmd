@@ -1,6 +1,6 @@
 ---
 title: "Notes"
-subtitle: "Short observations and remarks — things too small for a paper."
+subtitle: "Short observations and remarks — things too small for a paper. Not intended for publication."
 listing:
   contents: notes
   sort: "date desc"
