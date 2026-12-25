@@ -14,6 +14,9 @@ about:
     - icon: file-earmark-pdf
       text: arXiv
       href: https://arxiv.org/search/?searchtype=author&query=Limani%2C+Adem
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-5938-3670
 ---
 
 Welcome to my personal website!
