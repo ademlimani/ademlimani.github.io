@@ -42,7 +42,13 @@ $$
 $$
 hence $S$ is a distribution of order at most one, and it is clearly supported in $E$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S$ a well-defined distribution.
 
-**Proof of Proposition 1.** Let $E$ and $S$ be as above. Assume, for the sake of obtaining a contradiction, that $S$ can be written as in Proposition 1 with all $\mu_\alpha$ supported in $E$. Since each $2^{-n}e_1$ is an isolated point of $E$, we may for any integer $N>0$ find a smooth bump-function $\varphi_N \in C^\infty_0(\mathbb{R}^d)$ supported in the ball $\{|x|<2\}$, with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$. Then by definition we have $S(\varphi_N)=N$. In particular, this implies that $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a very small neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ survives, and hence we get
+**Proof of Proposition 1.** Let $E$ and $S$ be as above. Assume, for the sake of obtaining a contradiction, that $S$ can be written as in Proposition 1 with all $\mu_\alpha$ supported in $E$. Since each $2^{-n}e_1$ is an isolated point of $E$, we may for any integer $N>0$, exhibit smooth bump-functions $\varphi_N \in C^\infty_0(\mathbb{R}^d)$ supported in the ball $\{|x|<2\}$ with the following properties:
+\begin{enumerate}
+\item[(i)] $0\leq \varphi_N \leq 1$,
+\item[(ii)] $\varphi_N=1$ in a neighborhood of the points $\{2^{-1}e_1,\dots,2^{-N}e_1\}$,
+\item[(iii)] $\varphi_N=0$ in a neighboorhood of $\{2^{-k}e_1: j>N\}.
+\end{enumerate}
+Since $\varphi_N$ is locally constant in a very small neighborhood of $E$, we have that $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ contributes when paired with each $\varphi_N, and hence we get by definition that
 $$
 N = S(\varphi_N) = \int_E \varphi_N \, d\mu_0 \leq |\mu_0|(E) .
 $$
@@ -56,17 +62,17 @@ S(\varphi) = \sum_{n\geq 1} \int_0^{2^{-n}} \partial_1 \varphi(te_1) \, dt .
 $$
 Hence $S = -\partial_1 \sigma$, where $\sigma$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$, which has total mass $1$. So $S$ is the derivative of a single finite measure, but that measure is supported on the whole segment $[0,\tfrac{1}{2}e_1]$, and not in $E$ itself.
 
-Note that the construction indicates that the support may still be taken arbitrarily close to $\operatorname{supp}(S)$. Indeed, for each integer $k\geq 1$ we may start the sequence at a later point, and set
+Despite that the support cannot necessarily be taken to be $\operatorname{supp}(S)$, the construction indicates that the support may still be taken arbitrarily close to $\operatorname{supp}(S)$. Indeed, for each integer $k\geq 1$ we may start the sequence forming $E$ at a later point, that is, we consider
 $$
 E_k = \{0\}\cup\{2^{-n}e_1 : n>k\}, \qquad S_k(\varphi) = \sum_{n>k} \big( \varphi(2^{-n}e_1)-\varphi(0)\big).
 $$
-Then $S_k$ is supported in $E_k$, and the same argument gives $S_k = -\partial_1 \sigma_k$, where $\sigma_k$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$ with $n>k$. Hence we may write
+Then $S_k$ is a distribution of order $1$ supported in $E_k$, and the same argument gives $S_k = -\partial_1 \sigma_k$, where $\sigma_k$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$ with $n>k$. But this enables us to write
 $$
-S = \sum_{n=1}^{k} \big( \delta_{2^{-n}e_1} - \delta_0 \big) - \partial_1 \sigma_k .
+S = \sum_{n=1}^{k} \big( \delta_{2^{-n}e_1} - \delta_0 \big) - \partial_1 \sigma_k,
 $$
-The Dirac masses are supported in $E$, while $\sigma_k$ is supported in the segment $[0,2^{-(k+1)}e_1]$, which shrinks to the origin as $k\to \infty$. Hence the measures representing $S$ can be taken to be supported arbitrarily close to $E$.
+where the Dirac masses are supported in $E$, while $\sigma_k$ is supported in the segment $[0,2^{-(k+1)}e_1]$, which shrinks to the origin as $k\to \infty$. In conclusion, the measures representing $S$ can be taken to be supported arbitrarily close to $E$.
 
-Now, this observation is not a coincidence, and it turns out that one can always make the associated measures have supports arbitrarily close to the support of a given compactly supported distribution.
+This observation is not a coincidence, and it turns out that one can always make the associated measures have supports arbitrarily close to the support of a given compactly supported distribution.
 
 ::: {.observation}
 **Proposition 2 (Consolation prize).** Let $S$ be a compactly supported distribution on $\mathcal{U}$ of order $m$, and let $K\subset \mathcal{U}$ be any compact neighborhood of $\operatorname{supp}(S)$. Then there exist finite Borel measures $(\mu_\alpha)_{|\alpha|\leq m}$ supported in $K$, such that
