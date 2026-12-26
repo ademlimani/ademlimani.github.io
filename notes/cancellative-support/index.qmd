@@ -75,15 +75,15 @@ S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha .
 $$
 :::
 
-**Proof of Proposition 2.** Pick $\chi \in C^\infty_0(\mathcal{U})$ supported in $K$, with $\chi = 1$ in a neighborhood of $\operatorname{supp}(S)$. Since $S$ is of order $m$, the Leibniz rule gives
+**Proof of Proposition 2.** Pick $\chi \in C^\infty_0(\mathcal{U})$ supported in $K$, with $\chi = 1$ in a neighborhood of $\operatorname{supp}(S)$. Since $S$ is of order $m$, Leibniz rule gives
 $$
 |S(\varphi)| = |S(\chi \varphi)| \leq C \sum_{|\alpha|\leq m} \sup_K |\partial^\alpha \varphi|, \qquad \varphi \in C^\infty_0(\mathcal{U}).
 $$
-Hence $(\partial^\alpha \varphi|_K)_{|\alpha|\leq m} \mapsto S(\varphi)$ is a well-defined bounded linear functional on a subspace of $\bigoplus_{|\alpha|\leq m} C(K)$. By the Hahn-Banach theorem it extends to the whole space, and by the Riesz representation theorem there exist finite Borel measures $\nu_\alpha$ on $K$ with
+Hence $(\partial^\alpha \varphi|_K)_{|\alpha|\leq m} \mapsto S(\varphi)$ is a well-defined bounded linear functional on a subspace of $\bigoplus_{|\alpha|\leq m} C(K)$. By the Hahn-Banach theorem, it extends continuously to the whole space, and hence invoking the Riesz representation theorem, there exist finite Borel measures $\nu_\alpha$ on $K$ with
 $$
 S(\varphi) = \sum_{|\alpha|\leq m} \int_K \partial^\alpha \varphi \, d\nu_\alpha .
 $$
-The claim now follows with $\mu_\alpha = (-1)^{|\alpha|}\nu_\alpha$.
+The claim now follows by simply taking $\mu_\alpha = (-1)^{|\alpha|}\nu_\alpha$.
 
 ## References
 
