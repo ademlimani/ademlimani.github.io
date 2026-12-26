@@ -1,0 +1,11 @@
+---
+title: "Talks"
+---
+
+## 2026
+
+**Marcel Riesz (1886–1969). A century of the Riesz school in Lund** · [1 December 2026]{.teaching-term}<br>
+Lunds Matematiska Sällskap (Lund Mathematical Society), on the 100th anniversary of Riesz becoming professor in Lund. [Slides](files/riesz_talk.pdf) (PDF).
+
+**PhD to Postdoc. A personal journey** · [18 November 2026]{.teaching-term}<br>
+[Slides](files/postdoc_journey.pdf) (PDF).
