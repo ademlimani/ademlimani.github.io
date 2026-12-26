@@ -17,6 +17,8 @@ website:
         text: Publications
       - href: teaching.qmd
         text: Teaching
+      - href: talks.qmd
+        text: Talks
       - href: notes.qmd
         text: Notes
     right:
