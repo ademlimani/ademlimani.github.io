@@ -5,3 +5,4 @@ title-block-banner: false
 css: notes.css
 language:
   title-block-published: "Date"
+  appendix-attribution-bibtex: "In case of attribution, use"
