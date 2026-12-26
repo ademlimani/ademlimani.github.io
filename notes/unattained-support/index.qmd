@@ -43,12 +43,12 @@ $$
 hence $S$ is a distribution of order at most one, and it is clearly supported in $E$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S$ a well-defined distribution.
 
 **Proof of Proposition 1.** Let $E$ and $S$ be as above. Assume, for the sake of obtaining a contradiction, that $S$ can be written as in Proposition 1 with all $\mu_\alpha$ supported in $E$. Since each $2^{-n}e_1$ is an isolated point of $E$, we may for any integer $N>0$, exhibit smooth bump-functions $\varphi_N \in C^\infty_0(\mathbb{R}^d)$ supported in the ball $\{|x|<2\}$ with the following properties:
-\begin{enumerate}
-\item[(i)] $0\leq \varphi_N \leq 1$,
-\item[(ii)] $\varphi_N=1$ in a neighborhood of the points $\{2^{-1}e_1,\dots,2^{-N}e_1\}$,
-\item[(iii)] $\varphi_N=0$ in a neighboorhood of $\{2^{-k}e_1: j>N\}.
-\end{enumerate}
-Since $\varphi_N$ is locally constant in a very small neighborhood of $E$, we have that $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ contributes when paired with each $\varphi_N, and hence we get by definition that
+
+(i) $0\leq \varphi_N \leq 1$,
+(ii) $\varphi_N=1$ in a neighborhood of the points $\{2^{-1}e_1,\dots,2^{-N}e_1\}$,
+(iii) $\varphi_N=0$ in a neighborhood of $\{0\}\cup\{2^{-j}e_1: j>N\}$.
+
+Since $\varphi_N$ is locally constant in a very small neighborhood of $E$, we have that $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ contributes when paired with each $\varphi_N$, and hence we get by definition that
 $$
 N = S(\varphi_N) = \int_E \varphi_N \, d\mu_0 \leq |\mu_0|(E) .
 $$
