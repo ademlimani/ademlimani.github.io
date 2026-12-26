@@ -40,15 +40,15 @@ Note that by the mean value theorem, we have
 $$
 |S(\varphi)| \leq \sum_{n\geq 1} 2^{-n}\, \sup_{\mathbb{R}^d} |\partial_1 \varphi| = \sup_{\mathbb{R}^d}|\partial_1 \varphi|,
 $$
-hence $S$ is a distribution of order at most one, and it is clearly supported in $E$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S$ well-defined.
+hence $S$ is a distribution of order at most one, and it is clearly supported in $E$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S$ a well-defined distribution.
 
-**Proof of Proposition 1.** We show that the claim holds with $E$ and $S$ as above. Suppose that $S$ can be written as in Proposition 1, with all $\mu_\alpha$ supported in $E$. Fix a positive integer $N$. Since each $2^{-n}e_1$ is an isolated point of $E$, there exists $\varphi_N \in C^\infty_0(\mathbb{R}^d)$, supported in the ball $\{|x|<2\}$ and with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$, which includes the origin. Then $S(\varphi_N)=N$. In particular, $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ survives, and we get
+**Proof of Proposition 1.** Let $E$ and $S$ be as above. Assuming for the sake of obtaining a contradiction, that $S$ can be written as in Proposition 1 with all $\mu_\alpha$ supported in $E$. Since each $2^{-n}e_1$ is an isolated point of $E$, we may for any integer $N>0$ fins smooth bump-functions $\varphi_N \in C^\infty_0(\mathbb{R}^d)$ supported in the ball $\{|x|<2\}$, with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$. Then by definition we have $S(\varphi_N)=N$. In particular, this implies that $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a very small neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only $\mu_\alpha \neq 0$, and hence we get
 $$
 N = S(\varphi_N) = \int_E \varphi_N \, d\mu_0 \leq |\mu_0|(E) .
 $$
-This holds for all $N$, which contradicts that $\mu_0$ is a finite measure.
+Sending $N\to \infty$ contradicts that $\mu_0$ is a finite measure, and hence the claim follows.
 
-A similar construction appears in Hörmander's book [@hormander, Example 2.3.2], for any compact set which is not the union of finitely many compact connected sets.
+A similar construction appears in Hörmander's book [@hormander, Example 2.3.2], for any compact set which is not the union of finitely many compact connected sets, and the above proof can easily be adapted to also treat those examples.
 
 **Where the measure lives.** By the fundamental theorem of calculus, we have
 $$
