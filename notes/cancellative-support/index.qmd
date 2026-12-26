@@ -21,7 +21,7 @@ $$
 which naturally enables the extension of $S$ to a continuous linear functional on the space $C^m_0(\mathcal{U})$ of $m$ times continuously differentiable functions with compact support in $\mathcal{U}$. A tempting thought is that if we start with a compactly supported distribution $S$, say $\operatorname{supp}(S)\subseteq E$ for some compact subset $E\subset \mathcal{U}$, then the associated measures $\mu_\alpha$ can also be taken to be supported in $E$. However, it turns out that the aforementioned identification dramatically fails to preserve such supporting properties, and the purpose of this note is to demonstrate this failure by means of an instructive counter-example.
 
 ::: {.observation}
-**Proposition 1 (Failure of support preservation).** There exists a compact set $E \subset \mathbb{R}^d$ and a distribution $S$ of order one supported in $E$, such that for no integer $m\geq 0$ can $S$ be written as
+**Proposition 1.** There exists a compact set $E \subset \mathbb{R}^d$ and a distribution $S$ of order one supported in $E$, such that for no integer $m\geq 0$ can $S$ be written as
 $$
 S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha
 $$
