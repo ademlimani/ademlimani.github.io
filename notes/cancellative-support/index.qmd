@@ -10,8 +10,6 @@ bibliography: references.bib
 
 Adem Limani[^vr], Centre for Mathematical Sciences, Lund University
 
-*This note is not intended for publication.*
-
 [^vr]: Adem Limani is supported by the Swedish Research Council (Vetenskapsrådet), Starting Grant no. 2025-05093.
 
 It is a classical fact in distribution theory that any distribution $S$ on an open set $\mathcal{U} \subseteq \mathbb{R}^d$ of finite order $m$ can be identified with a tuple of locally finite Borel measures $(\mu_\alpha)_{|\alpha|\leq m}$ on $\mathcal{U}$, via
@@ -42,7 +40,7 @@ $$
 $$
 hence $S$ is a distribution of order at most one, and it is clearly supported in $E$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S$ a well-defined distribution.
 
-**Proof of Proposition 1.** Let $E$ and $S$ be as above. Assuming for the sake of obtaining a contradiction, that $S$ can be written as in Proposition 1 with all $\mu_\alpha$ supported in $E$. Since each $2^{-n}e_1$ is an isolated point of $E$, we may for any integer $N>0$ fins smooth bump-functions $\varphi_N \in C^\infty_0(\mathbb{R}^d)$ supported in the ball $\{|x|<2\}$, with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$. Then by definition we have $S(\varphi_N)=N$. In particular, this implies that $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a very small neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only $\mu_\alpha \neq 0$, and hence we get
+**Proof of Proposition 1.** Let $E$ and $S$ be as above. Assume, for the sake of obtaining a contradiction, that $S$ can be written as in Proposition 1 with all $\mu_\alpha$ supported in $E$. Since each $2^{-n}e_1$ is an isolated point of $E$, we may for any integer $N>0$ find a smooth bump-function $\varphi_N \in C^\infty_0(\mathbb{R}^d)$ supported in the ball $\{|x|<2\}$, with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$. Then by definition we have $S(\varphi_N)=N$. In particular, this implies that $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a very small neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ survives, and hence we get
 $$
 N = S(\varphi_N) = \int_E \varphi_N \, d\mu_0 \leq |\mu_0|(E) .
 $$
@@ -75,7 +73,7 @@ S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha .
 $$
 :::
 
-**Proof of Proposition 2.** Pick $\chi \in C^\infty_0(\mathcal{U})$ supported in $K$, with $\chi = 1$ in a neighborhood of $\operatorname{supp}(S)$. Since $S$ is of order $m$, Leibniz rule gives
+**Proof of Proposition 2.** Pick $\chi \in C^\infty_0(\mathcal{U})$ supported in $K$, with $\chi = 1$ in a neighborhood of $\operatorname{supp}(S)$. Since $S$ is of order $m$, the Leibniz rule gives
 $$
 |S(\varphi)| = |S(\chi \varphi)| \leq C \sum_{|\alpha|\leq m} \sup_K |\partial^\alpha \varphi|, \qquad \varphi \in C^\infty_0(\mathcal{U}).
 $$
