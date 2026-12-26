@@ -2,7 +2,7 @@
 title: "An unattained support phenomenon for distributions"
 date: 2026-12-25
 categories: [distributions]
-description: "A distribution supported in a compact set E need not be expressible as a sum of derivatives of measures supported in E."
+description: "A distribution supported in a compact set E need not be represented as a sum of derivatives of measures supported in E."
 toc: false
 draft: false
 bibliography: references.bib
@@ -18,7 +18,7 @@ It is a classical fact in distribution theory that any distribution $S$ on an op
 $$
 S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha ,
 $$
-which naturally enables the extension of $S$ to a continuous linear functional on the space $C^m_0(\mathcal{U})$ of $m$ times continuously differentiable functions with compact support in $\mathcal{U}$. A tempting thought is that if we start with a compactly supported distribution $S$, say $\operatorname{supp}(S)\subseteq E$ for some compact subset $E\subset \mathcal{U}$, then the associated measures $\mu_\alpha$ can also be taken to be supported in $E$. However, it turns out that the aforementioned identification dramatically fails to preserve such supporting properties, and the purpose of this note is to demonstrate this failure by means of an instructive counter-example.
+which naturally enables the extension of $S$ to a continuous linear functional on the space $C^m_0(\mathcal{U})$ of $m$ times continuously differentiable functions with compact support in $\mathcal{U}$. A tempting thought is that if we start with a distribution $S$ with compact support $\operatorname{supp}(S) \subset \mathcal{U}$, then the associated measures $\mu_\alpha$ can also be taken to be supported in $\operatorname{supp}(S)$. However, it turns out that the aforementioned identification dramatically fails to preserve such supporting properties, and the purpose of this note is to demonstrate this failure by means of an instructive counter-example.
 
 ::: {.observation}
 **Proposition 1.** There exists a compact set $E \subset \mathbb{R}^d$ and a distribution $S$ of order one supported in $E$, such that for no integer $m\geq 0$ can $S$ be written as
@@ -27,19 +27,19 @@ S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha
 $$
 with finite Borel measures $\mu_\alpha$ supported in $E$.
 :::
-**The distribution.** Let $e_1$ denote the first unit vector in $\mathbb{R}^d$. For each integer $k\geq 0$, the set
+**The distribution.** Let $e_1$ denote the first unit vector in $\mathbb{R}^d$. For each integer $k\geq 0$, consider the compact sets
 $$
 E_k = \{0\}\cup\{2^{-n}e_1 : n>k\}
 $$
-is compact, and we define
+and define the distributions
 $$
 S_k(\varphi) = \sum_{n>k} \big( \varphi(2^{-n}e_1)-\varphi(0)\big), \qquad \varphi \in C^\infty_0(\mathbb{R}^d).
 $$
-By the mean value theorem, we have
+Note that by the mean value theorem, we have
 $$
-|S_k(\varphi)| \leq \sum_{n>k} 2^{-n}\, \sup_{\mathbb{R}^d} |\partial_1 \varphi| = 2^{-k}\sup_{\mathbb{R}^d}|\partial_1 \varphi| .
+|S_k(\varphi)| \leq \sum_{n>k} 2^{-n}\, \sup_{\mathbb{R}^d} |\partial_1 \varphi| = 2^{-k}\sup_{\mathbb{R}^d}|\partial_1 \varphi,
 $$
-Hence $S_k$ is a distribution of order at most one, and it is clearly supported in $E_k$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S_k$ well-defined.
+hence $S_k$ is a distribution of order at most one, and it is clearly supported in $E_k$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S_k$ well-defined.
 
 **Proof of Proposition 1.** We show that the claim holds with $E=E_k$ and $S=S_k$, for any $k\geq 0$. Suppose that $S_k$ can be written as in Proposition 1, with all $\mu_\alpha$ supported in $E_k$. Fix a positive integer $N$. Since each $2^{-n}e_1$ with $n>k$ is an isolated point of $E_k$, there exists $\varphi_N \in C^\infty_0(\mathbb{R}^d)$, supported in the ball $\{|x|<2\}$ and with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-(k+1)}e_1,\dots,2^{-(k+N)}e_1\}$ and vanishes in a neighborhood of the remaining part of $E_k$, which includes the origin. Then $S_k(\varphi_N)=N$. In particular, $S_k$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a neighborhood of $E_k$, thus $\partial^\alpha \varphi_N = 0$ on $E_k$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E_k$, only the term with $\alpha = 0$ survives, and we get
 $$
