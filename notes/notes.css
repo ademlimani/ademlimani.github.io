@@ -34,3 +34,14 @@ main.content p > strong:first-child { color: #1f4e79; }
 @media (max-width: 600px) {
   main.content { font-size: 1.1rem; }
 }
+
+/* Lists written as (i), (ii), (iii) in a note keep their brackets. */
+@counter-style paren-roman {
+  system: extends lower-roman;
+  prefix: "(";
+  suffix: ") ";
+}
+
+ol[type="i"] {
+  list-style-type: paren-roman !important;
+}
