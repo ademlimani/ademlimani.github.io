@@ -2,3 +2,6 @@ author: "Adem Limani"
 citation: true
 toc: true
 title-block-banner: false
+css: notes.css
+language:
+  title-block-published: "Date"
