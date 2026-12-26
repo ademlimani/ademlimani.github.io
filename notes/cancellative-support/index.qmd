@@ -1,5 +1,5 @@
 ---
-title: "A cancellative support phenomenon for distributions"
+title: "An unattained support phenomenon for distributions"
 date: 2026-12-25
 categories: [distributions]
 description: "A distribution supported in a compact set E need not be expressible as a sum of derivatives of measures supported in E."
@@ -27,16 +27,6 @@ S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha
 $$
 with finite Borel measures $\mu_\alpha$ supported in $E$.
 :::
-
-Despite this systematic failure of preserving supports, it is still possible to force the associated measures to have supports arbitrarily close to the support of $S$. In this sense, we still have the following consolation prize.
-
-::: {.observation}
-**Proposition 2 (Consolation prize).** Let $S$ be a compactly supported distribution on $\mathcal{U}$ of order $m$, and let $K\subset \mathcal{U}$ be any compact neighborhood of $\operatorname{supp}(S)$. Then there exist finite Borel measures $(\mu_\alpha)_{|\alpha|\leq m}$ supported in $K$, such that
-$$
-S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha .
-$$
-:::
-
 **The distribution.** Let $e_1$ denote the first unit vector in $\mathbb{R}^d$. For each integer $k\geq 0$, the set
 $$
 E_k = \{0\}\cup\{2^{-n}e_1 : n>k\}
@@ -65,11 +55,20 @@ S_k(\varphi) = \sum_{n>k} \int_0^{2^{-n}} \partial_1 \varphi(te_1) \, dt .
 $$
 Hence $S_k = -\partial_1 \sigma_k$, where $\sigma_k$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$ with $n>k$, which has total mass $2^{-k}$. So $S_k$ is the derivative of a single finite measure, but that measure is supported on the whole segment $[0,2^{-(k+1)}e_1]$, and not in $E_k$ itself.
 
-Already this construction indicates that the consolation prize is true. Indeed, for any $k\geq 1$ we may write
+Note that the construction indicates that the support may still be taken arbitrary close to $\operatorname{supp}(S_0)$. Indeed, for any $k\geq 1$ we may write
 $$
 S_0 = \sum_{n=1}^{k} \big( \delta_{2^{-n}e_1} - \delta_0 \big) - \partial_1 \sigma_k .
 $$
-The Dirac masses are supported in $E_0$, while $\sigma_k$ is supported in the segment $[0,2^{-(k+1)}e_1]$, which shrinks to the origin as $k\to \infty$. Hence the measures representing $S_0$ can be taken to be supported arbitrarily close to $E_0$. The price to pay is that the Dirac masses have total mass $2k$, which tends to infinity.
+The Dirac masses are supported in $E_0$, while $\sigma_k$ is supported in the segment $[0,2^{-(k+1)}e_1]$, which shrinks to the origin as $k\to \infty$. Hence the measures representing $S_0$ can be taken to be supported arbitrarily close to $E_0$. 
+
+Now, this observation is not a coincidence, and it turns that one can always make the associated measures to have supports arbitrarily close to the support of given compactly supported distribution.  
+
+::: {.observation}
+**Proposition 2 (Consolation prize).** Let $S$ be a compactly supported distribution on $\mathcal{U}$ of order $m$, and let $K\subset \mathcal{U}$ be any compact neighborhood of $\operatorname{supp}(S)$. Then there exist finite Borel measures $(\mu_\alpha)_{|\alpha|\leq m}$ supported in $K$, such that
+$$
+S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha .
+$$
+:::
 
 **Proof of Proposition 2.** Pick $\chi \in C^\infty_0(\mathcal{U})$ supported in $K$, with $\chi = 1$ in a neighborhood of $\operatorname{supp}(S)$. Since $S$ is of order $m$, the Leibniz rule gives
 $$
