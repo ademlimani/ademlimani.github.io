@@ -27,23 +27,24 @@ S = \sum_{|\alpha|\leq m} \partial^\alpha \mu_\alpha
 $$
 with finite Borel measures $\mu_\alpha$ supported in $E$.
 :::
-**The distribution.** Let $e_1$ denote the first unit vector in $\mathbb{R}^d$. For each integer $k\geq 0$, consider the compact sets
+
+**The distribution.** Let $e_1$ denote the first unit vector in $\mathbb{R}^d$. Consider the compact set
 $$
-E_k = \{0\}\cup\{2^{-n}e_1 : n>k\}
+E = \{0\}\cup\{2^{-n}e_1 : n=1,2,3,\dots\}
 $$
-and define the distributions
+and define the distribution
 $$
-S_k(\varphi) = \sum_{n>k} \big( \varphi(2^{-n}e_1)-\varphi(0)\big), \qquad \varphi \in C^\infty_0(\mathbb{R}^d).
+S(\varphi) = \sum_{n\geq 1} \big( \varphi(2^{-n}e_1)-\varphi(0)\big), \qquad \varphi \in C^\infty_0(\mathbb{R}^d).
 $$
 Note that by the mean value theorem, we have
 $$
-|S_k(\varphi)| \leq \sum_{n>k} 2^{-n}\, \sup_{\mathbb{R}^d} |\partial_1 \varphi| = 2^{-k}\sup_{\mathbb{R}^d}|\partial_1 \varphi,
+|S(\varphi)| \leq \sum_{n\geq 1} 2^{-n}\, \sup_{\mathbb{R}^d} |\partial_1 \varphi| = \sup_{\mathbb{R}^d}|\partial_1 \varphi|,
 $$
-hence $S_k$ is a distribution of order at most one, and it is clearly supported in $E_k$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S_k$ well-defined.
+hence $S$ is a distribution of order at most one, and it is clearly supported in $E$. Note that the Dirac masses at the points $2^{-n}e_1$ have infinite total mass, and it is only the cancellation with the masses at the origin that makes $S$ well-defined.
 
-**Proof of Proposition 1.** We show that the claim holds with $E=E_k$ and $S=S_k$, for any $k\geq 0$. Suppose that $S_k$ can be written as in Proposition 1, with all $\mu_\alpha$ supported in $E_k$. Fix a positive integer $N$. Since each $2^{-n}e_1$ with $n>k$ is an isolated point of $E_k$, there exists $\varphi_N \in C^\infty_0(\mathbb{R}^d)$, supported in the ball $\{|x|<2\}$ and with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-(k+1)}e_1,\dots,2^{-(k+N)}e_1\}$ and vanishes in a neighborhood of the remaining part of $E_k$, which includes the origin. Then $S_k(\varphi_N)=N$. In particular, $S_k$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a neighborhood of $E_k$, thus $\partial^\alpha \varphi_N = 0$ on $E_k$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E_k$, only the term with $\alpha = 0$ survives, and we get
+**Proof of Proposition 1.** We show that the claim holds with $E$ and $S$ as above. Suppose that $S$ can be written as in Proposition 1, with all $\mu_\alpha$ supported in $E$. Fix a positive integer $N$. Since each $2^{-n}e_1$ is an isolated point of $E$, there exists $\varphi_N \in C^\infty_0(\mathbb{R}^d)$, supported in the ball $\{|x|<2\}$ and with $0\leq \varphi_N \leq 1$, which equals $1$ in a neighborhood of $\{2^{-1}e_1,\dots,2^{-N}e_1\}$ and vanishes in a neighborhood of the remaining part of $E$, which includes the origin. Then $S(\varphi_N)=N$. In particular, $S$ is not of order zero. On the other hand, $\varphi_N$ is locally constant in a neighborhood of $E$, thus $\partial^\alpha \varphi_N = 0$ on $E$ for all $\alpha \neq 0$. Since the measures $\mu_\alpha$ are supported in $E$, only the term with $\alpha = 0$ survives, and we get
 $$
-N = S_k(\varphi_N) = \int_{E_k} \varphi_N \, d\mu_0 \leq |\mu_0|(E_k) .
+N = S(\varphi_N) = \int_E \varphi_N \, d\mu_0 \leq |\mu_0|(E) .
 $$
 This holds for all $N$, which contradicts that $\mu_0$ is a finite measure.
 
@@ -51,17 +52,21 @@ A similar construction appears in Hörmander's book [@hormander, Example 2.3.2],
 
 **Where the measure lives.** By the fundamental theorem of calculus, we have
 $$
-S_k(\varphi) = \sum_{n>k} \int_0^{2^{-n}} \partial_1 \varphi(te_1) \, dt .
+S(\varphi) = \sum_{n\geq 1} \int_0^{2^{-n}} \partial_1 \varphi(te_1) \, dt .
 $$
-Hence $S_k = -\partial_1 \sigma_k$, where $\sigma_k$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$ with $n>k$, which has total mass $2^{-k}$. So $S_k$ is the derivative of a single finite measure, but that measure is supported on the whole segment $[0,2^{-(k+1)}e_1]$, and not in $E_k$ itself.
+Hence $S = -\partial_1 \sigma$, where $\sigma$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$, which has total mass $1$. So $S$ is the derivative of a single finite measure, but that measure is supported on the whole segment $[0,\tfrac{1}{2}e_1]$, and not in $E$ itself.
 
-Note that the construction indicates that the support may still be taken arbitrary close to $\operatorname{supp}(S_0)$. Indeed, for any $k\geq 1$ we may write
+Note that the construction indicates that the support may still be taken arbitrarily close to $\operatorname{supp}(S)$. Indeed, for each integer $k\geq 1$ we may start the sequence at a later point, and set
 $$
-S_0 = \sum_{n=1}^{k} \big( \delta_{2^{-n}e_1} - \delta_0 \big) - \partial_1 \sigma_k .
+E_k = \{0\}\cup\{2^{-n}e_1 : n>k\}, \qquad S_k(\varphi) = \sum_{n>k} \big( \varphi(2^{-n}e_1)-\varphi(0)\big).
 $$
-The Dirac masses are supported in $E_0$, while $\sigma_k$ is supported in the segment $[0,2^{-(k+1)}e_1]$, which shrinks to the origin as $k\to \infty$. Hence the measures representing $S_0$ can be taken to be supported arbitrarily close to $E_0$. 
+Then $S_k$ is supported in $E_k$, and the same argument gives $S_k = -\partial_1 \sigma_k$, where $\sigma_k$ is the sum of the arc-length measures on the line segments $[0,2^{-n}e_1]$ with $n>k$. Hence we may write
+$$
+S = \sum_{n=1}^{k} \big( \delta_{2^{-n}e_1} - \delta_0 \big) - \partial_1 \sigma_k .
+$$
+The Dirac masses are supported in $E$, while $\sigma_k$ is supported in the segment $[0,2^{-(k+1)}e_1]$, which shrinks to the origin as $k\to \infty$. Hence the measures representing $S$ can be taken to be supported arbitrarily close to $E$.
 
-Now, this observation is not a coincidence, and it turns that one can always make the associated measures to have supports arbitrarily close to the support of given compactly supported distribution.  
+Now, this observation is not a coincidence, and it turns out that one can always make the associated measures have supports arbitrarily close to the support of a given compactly supported distribution.
 
 ::: {.observation}
 **Proposition 2 (Consolation prize).** Let $S$ be a compactly supported distribution on $\mathcal{U}$ of order $m$, and let $K\subset \mathcal{U}$ be any compact neighborhood of $\operatorname{supp}(S)$. Then there exist finite Borel measures $(\mu_\alpha)_{|\alpha|\leq m}$ supported in $K$, such that
