@@ -28,7 +28,7 @@ main.content p > strong:first-child { color: #1f4e79; }
 
 /* Citation block: keep only the attribution line and the BibTeX entry */
 #quarto-citation h2,
-#quarto-citation pre ~ .quarto-appendix-secondary-label,
+#quarto-citation .quarto-appendix-secondary-label ~ .quarto-appendix-secondary-label,
 #quarto-citation .quarto-appendix-citeas { display: none; }
 
 @media (max-width: 600px) {
