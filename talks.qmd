@@ -2,10 +2,17 @@
 title: "Talks"
 ---
 
-## 2026
+## Popular scientific talks
+
+### Upcoming
+
+**Osäkerhetsprincipen och matematikens dolda djup** · [17 March 2027]{.teaching-term}<br>
+NMT-dagarna, Lund University, for upper secondary school students and teachers. Lundmarksalen, Astronomihuset, 14:15–15:00. [Event page](https://www.nmt.lu.se/app/?event=1433).
+
+### 2026
 
 **Marcel Riesz (1886–1969). A century of the Riesz school in Lund** · [1 December 2026]{.teaching-term}<br>
 Lunds Matematiska Sällskap (Lund Mathematical Society), on the 100th anniversary of Riesz becoming professor in Lund. [Slides](files/riesz_talk.pdf) (PDF).
 
-**PhD to Postdoc. A personal journey** · [18 November 2026]{.teaching-term}<br>
-[Slides](files/postdoc_journey.pdf) (PDF).
+**A personal journey from PhD to postdoc** · [18 November 2026]{.teaching-term}<br>
+Naturvetenskapliga doktorandrådet (NDR), Faculty of Science, Lund University. [Slides](files/postdoc_journey.pdf) (PDF).
